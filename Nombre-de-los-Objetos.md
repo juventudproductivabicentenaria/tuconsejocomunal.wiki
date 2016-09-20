@@ -1,0 +1,1 @@
+En esta pagina se describen los nombre de los objetos a demandar en Odoo con una breve descripción.
